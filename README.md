@@ -15,12 +15,13 @@ I work on application support, issue resolution, ticketing, testing, and data an
   User/application issue resolution, ticketing, application testing, and defect documentation.
 
 ### Projects
-- **Smart Health Hub** — academic project
-- **Web-Based Learning Management System** — academic project
-- **Stress Detection using ML and Image Processing** — academic project
+- **[Smart Health Hub](https://github.com/bobbasrisailaja1/smart-health-hub)** — academic project: health information / appointment management concept using Python and SQL
+- **[Web-Based Learning Management System](https://github.com/bobbasrisailaja1/web-based-learning-management-system)** — academic project: course, enrollment, and learner progress management
+- **[Stress Detection using ML and Image Processing](https://github.com/bobbasrisailaja1/stress-detection-ml)** — academic project: machine learning and image-processing workflow for stress detection
 
 ### Education
-- MS, Computer Science — University of Texas at Arlington
-- BTech, Computer Science — SRKR Engineering College
+- MS, Computer Science — University of Texas at Arlington (2025)
+- BTech, Computer Science — SRKR Engineering College (2023)
+- Diploma, Computer Engineering (2020)
 
 📫 Open to entry-level / early-career IT, application support, and data roles in the US.
